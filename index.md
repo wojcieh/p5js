@@ -1,35 +1,51 @@
 ---
-title: Home
-layout: home
+title: Spis treści
+layout: default
+nav_order: 1 
+has_children: true # KLUCZOWE: Mówi, że to jest węzeł nadrzędny
 ---
-
-This is a *bare-minimum* template to create a Jekyll site that uses the [Just the Docs] theme. You can easily set the created site to be published on [GitHub Pages] – the [README] file explains how to do that, along with other details.
-
-If [Jekyll] is installed on your computer, you can also build and preview the created site *locally*. This lets you test changes before committing them, and avoids waiting for GitHub Pages.[^1] And you will be able to deploy your local build to a different platform than GitHub Pages.
-
-More specifically, the created site:
-
-- uses a gem-based approach, i.e. uses a `Gemfile` and loads the `just-the-docs` gem
-- uses the [GitHub Pages / Actions workflow] to build and publish the site on GitHub Pages
-
-Other than that, you're free to customize sites that you create with this template, however you like. You can easily change the versions of `just-the-docs` and Jekyll it uses, as well as adding further plugins.
-
-[Browse our documentation][Just the Docs] to learn more about how to use this theme.
-
-To get started with creating a site, simply:
-
-1. click "[use this template]" to create a GitHub repository
-2. go to Settings > Pages > Build and deployment > Source, and select GitHub Actions
-
-If you want to maintain your docs in the `docs` directory of an existing project repo, see [Hosting your docs from an existing project repo](https://github.com/just-the-docs/just-the-docs-template/blob/main/README.md#hosting-your-docs-from-an-existing-project-repo) in the template README.
-
-----
-
-[^1]: [It can take up to 10 minutes for changes to your site to publish after you push the changes to GitHub](https://docs.github.com/en/pages/setting-up-a-github-pages-site-with-jekyll/creating-a-github-pages-site-with-jekyll#creating-your-site).
-
-[Just the Docs]: https://just-the-docs.github.io/just-the-docs/
-[GitHub Pages]: https://docs.github.com/en/pages
-[README]: https://github.com/just-the-docs/just-the-docs-template/blob/main/README.md
-[Jekyll]: https://jekyllrb.com
-[GitHub Pages / Actions workflow]: https://github.blog/changelog/2022-07-27-github-pages-custom-github-actions-workflows-beta/
-[use this template]: https://github.com/just-the-docs/just-the-docs-template/generate
+0.  Start: Cyfrowa Paleta i rozgrzewka
+    1. Wprowadzenie: Po co programować, jeśli można tworzyć sztukę?
+    2. Zapoznanie ze środowiskiem p5.js Web Editor. setup() (scena) i draw() (klatki filmu)
+1. Moduł I: Płótno i Ozdabianie
+   1. System współrzędnych 2D (lewitowanie kształtów)
+   2. Rysowanie podstawowych kształtów: rect(), ellipse(), line(), triangle() (budowanie z klocków)
+   3. Stylizacja: fill(), stroke(), strokeWeight(), noStroke(), noFill() (kolor i faktura)
+2. Moduł II: Skrzynki na Skarby (Pamiętanie)
+   1. Wprowadzenie do zmiennych (let): Co to są i dlaczego to są nasze notatniki
+   2. Zastosowanie zmiennych do kontroli pozycji i rozmiaru kształtów (dynamiczne proporcje)
+   3. Wbudowane zmienne p5.js: width, height, frameCount (czas i przestrzeń)
+3. Moduł III: Dotyk Myszki (Gadamy z Kodem)
+   1. Interakcja 1: Pozycja kursora: mouseX, mouseY (tworzenie "śladu myszy")
+   2. Interakcja 2: Zmienne pmouseX, pmouseY (rysowanie z prędkością/inercją
+   3. Magiczna Transformacja: funkcja map() (przekładanie ruchu na kolor, dźwięk lub rozmiar)
+   4. Projekt 1: Interaktywny Horyzont (zmiana tła, jakbyśmy patrzyli przez kalejdoskop)
+4. Moduł IV: Magiczne 'Jeśli' (Podejmowanie Decyzji)
+   1. Funkcje warunkowe: if i else. Operatory porównania (Czy to jest większe/mniejsze?)
+   2. Operatory logiczne: && (i), || (lub). Tworzenie zasad dla naszego kodu.
+   3. Projekt 2: Magiczny Przycisk Stanu (obiekt zmieniający się, gdy go "zauważymy")
+5. Moduł V: Kopiowanie Wzorów (Wielkie Powtórzenia)
+   1. Wprowadzenie do pętli for: struktura (liczymy od 0, aż do...)
+   2. Praktyczne zastosowanie pętli: Rysowanie rzędu i kolumny obiektów
+   3. Siatki fraktalne: Łączenie dwóch pętli for (pętla w pętli) do tworzenia siatek 2D
+   4. Sztuczki z if w pętli: Tworzenie wzorów mozaiki i szachownicy
+6. Moduł VI: Cała Banda (Zarządzanie Tłumem)
+   1. Tablice (Arrays): Jak przechowywać dziesięć, sto, tysiąc cząsteczek jednocześnie?
+   2. Funkcja random(): Wprowadzenie elementu kontrolowanego chaosu
+   3. Projekt 3: Generowanie Gwiezdnego Pyłu (dynamiczny deszcz/śnieg/rój)
+7. Moduł VII: Własne Supermoce (Przepisy na Kod)
+   1. Własne funkcje: Deklaracja i wywoływanie (tworzenie skrótów do zadań)
+   2. Wprowadzenie do obiektów: Pojęcie klasy (przepis) i instancji (ciastko)
+   3. Definiowanie prostej klasy: Właściwości i metody (jak tworzyć "ożywione" klocki)
+   4. Moduł VIII: Wirtualne Życie (Oddech dla Kodu)
+   5. Projekt 4: Tworzenie klasy Particle (cząsteczka z własną osobowością)
+   6. Projekt 4: Kontrola wielu obiektów: tworzenie roju
+   7. Animacja obiektów: Zastosowanie klas i pętli do stworzenia symulacji cząsteczek/bąbelków
+9. Moduł IX: Napisy i Wczytywanie Wizji
+   1.  Typografia: textSize(), textAlign(), text() (jak rozmawiać na płótnie)
+   2.  Wczytywanie obrazów i fontów (rozszerzanie możliwości wizualnych)
+10. Wielki Finał Projektowy
+    1.  Projekt końcowy: Pomysł i Planowanie Wizji (burza mózgów, szkice)
+    2.  Projekt końcowy: Implementacja i animacja złożonych interakcji
+    3.  Projekt końcowy: Estetyka i dopracowanie (Polishing, czyli szlifowanie diamentu)
+    4.  Projekt końcowy: Obrona i Prezentacja (Pokaz Światu!)
