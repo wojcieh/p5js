@@ -1,9 +1,11 @@
 ---
 title: Spis treści
 layout: default
-nav_order: 1 
+nav_order: 0
 has_children: true # KLUCZOWE: Mówi, że to jest węzeł nadrzędny
 ---
+## Po co programować, jeśli można tworzyć sztukę?
+Spis treści
 0.  Start: Cyfrowa Paleta i rozgrzewka
     1. Wprowadzenie: Po co programować, jeśli można tworzyć sztukę?
     2. Zapoznanie ze środowiskiem p5.js Web Editor. setup() (scena) i draw() (klatki filmu)
@@ -49,3 +51,35 @@ has_children: true # KLUCZOWE: Mówi, że to jest węzeł nadrzędny
     2.  Projekt końcowy: Implementacja i animacja złożonych interakcji
     3.  Projekt końcowy: Estetyka i dopracowanie (Polishing, czyli szlifowanie diamentu)
     4.  Projekt końcowy: Obrona i Prezentacja (Pokaz Światu!)
+
+
+---
+title: Pełny Spis Treści Kursu P5.js
+layout: default
+nav_order: 1 # Opcjonalnie: ustawia tę stronę na początku nawigacji
+---
+
+# Pełny Spis Treści Kursu P5.js
+
+{% comment %}
+  Pętla grupuje wszystkie strony i sortuje je według parent (Moduł) oraz nav_order (Lekcja)
+{% endcomment %}
+
+{% assign sorted_pages = site.pages | sort: "nav_order" %}
+
+{% assign modules = sorted_pages | where: "has_children", true %}
+
+{% for module in modules %}
+  <section class="module-summary">
+    <h2><a href="{{ module.url | relative_url }}">{{ module.title }}</a></h2>
+
+    <ol>
+      {% comment %} Filtrujemy strony, których parentem jest bieżący moduł {% endcomment %}
+      {% assign lessons = sorted_pages | where: "parent", module.title %}
+      
+      {% for lesson in lessons %}
+        <li><a href="{{ lesson.url | relative_url }}">{{ lesson.title }}</a></li>
+      {% endfor %}
+    </ol>
+  </section>
+{% endfor %}

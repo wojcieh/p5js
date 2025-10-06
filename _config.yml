@@ -1,4 +1,4 @@
-title: Kretywne programowanie w 5pjs
+title: Kretywne 5pjs
 description: Kurs kreatywnego programowania w p5js
 theme: just-the-docs
 
@@ -6,3 +6,20 @@ url: https://just-the-docs.github.io
 
 aux_links:
   Template Repository: https://github.com/just-the-docs/just-the-docs-template
+# USTAWIENIA GŁÓWNE
+remote_theme: just-the-docs
+# USTAWIENIA NAWIGACJI (BOCZNY PASEK)
+# Ustawienia te są globalne i będą wyświetlane zgodnie z plikami w katalogu głównym
+just_the_docs:
+  search_enabled: true
+  nav_title: P5.js
+  # Tutaj możesz skonfigurować kolory, jeśli chcesz odróżnić go od innych kursów
+  # color_scheme: dark
+
+# Wyciszanie dat i innych niepotrzebnych rzeczy w kursie
+defaults:
+  -
+    scope:
+      path: "" # Dotyczy wszystkich stron
+    values:
+      layout: default # Używaj domyślnego layoutu Just The Docs
